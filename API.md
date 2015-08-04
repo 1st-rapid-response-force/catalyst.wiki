@@ -5,7 +5,6 @@ The Catalyst API allows for other services to query 1st RRF service to obtain in
 **Route: **/api/loadout/{steam_id}
 Returns JSON object
 ```
-
 {  
      "steam_id": "765... Steam ID",  
      "vpf_name": "RNK. Last.F",  
@@ -24,6 +23,5 @@ Returns JSON object
                "vpf_id":1,  
                "loadout_id":2  
           }}]}  
-`
-
+'''
 The Important Fields are category and class_name

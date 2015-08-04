@@ -23,5 +23,5 @@ Returns JSON object
             "vpf_id":1,  
             "loadout_id":2  
         }}]}
-  
+```
 The Important Fields are category and class_name

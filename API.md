@@ -2,7 +2,7 @@ The Catalyst API allows for other services to query 1st RRF service to obtain in
 # API
 ## Loadout
 ### Get Loadout
-**Route: ** /api/loadout/{steam_id}  
+**Route:** /api/loadout/{steam_id}  
 Returns JSON object  
 ```json
 { 

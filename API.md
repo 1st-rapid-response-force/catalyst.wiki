@@ -1,8 +1,8 @@
 The Catalyst API allows for other services to query 1st RRF service to obtain information for services.
 # API
 ## Training
-### Post Loadout
-**Route:** /api/loadout/{steam_id}  
+### Post Range Qualification
+**Route:** /api/training/ranges  
 Returns "Success" 200 (if saved successfully) or "No User Found with that Steam ID" and HTML Response Code 422
 ```json
 { 

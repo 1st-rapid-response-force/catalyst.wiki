@@ -15,7 +15,7 @@ Returns "Success" 200 (if saved successfully) or "No User Found with that Steam 
 ```
 ## VPF
 #### Validate 1st RRF Member
-**Route:** api/vpf/validate/{steam_id}
+**Route:** api/vpf/validate/{steam_id}  
 Returns JSON object  
 ```json
 { 

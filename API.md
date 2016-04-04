@@ -13,8 +13,19 @@ Returns "Success" 200 (if saved successfully) or "No User Found with that Steam 
     "weapon": "SCAR_H 70"
 }
 ```
-## Loadout
-### Get Loadout
+## VPF
+#### Validate 1st RRF Member
+**Route:** api/vpf/validate/{steam_id}
+Returns JSON object  
+```json
+{ 
+    "steam_id": "765... Steam ID",  
+    "member": "true/false", 
+}
+```  
+
+### Loadout
+#### Get Loadout
 **Route:** /api/loadout/{steam_id}  
 Returns JSON object  
 ```json

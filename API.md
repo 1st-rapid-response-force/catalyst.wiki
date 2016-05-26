@@ -49,4 +49,43 @@ Returns JSON object
         }}]
 }
 ```
-The Important Fields are category and class_name
+The Important Fields are category and class_name  
+    
+### Qualifications  
+#### Get Qualifications
+**Route:** /api/qualification/{steam_id}  
+Returns JSON object  
+```json
+{
+    "id":1,
+    "name":"Expert Marksman",
+    "storage_image":"cloud",
+    "public_image":"awards_01_tdjlzg",
+    "description":"Given for a 58+\/60 on the Rifle Range Course",
+    "promotionPoints":10,
+    "created_at":"2015-08-03 10:13:35",
+    "updated_at":"2016-04-24 11:24:07",
+    "pivot":{"vpf_id":1,"qualification_id":1,"date_awarded":"2016-04-23"}},
+{
+    "id":5,
+    "name":"1st RRF - Member",
+    "storage_image":"cloud",
+    "public_image":"patch_xvxndf",
+    "description":"Enlisted into the 1st RRF",
+    "promotionPoints":0,
+    "created_at":"2015-08-04 14:51:52",
+    "updated_at":"2015-08-04 14:51:52",
+    "pivot":{"vpf_id":1,"qualification_id":5,"date_awarded":"2015-08-04"}},
+{
+    "id":6,
+    "name":"11B - Qualification",
+    "storage_image":"cloud",
+    "public_image":"eucon25kkexdf6bsxnbm",
+    "description":"Given to members who complete the AIT 11B Infantry Course",
+    "promotionPoints":5,
+    "created_at":"2015-08-04 16:01:46",
+    "updated_at":"2015-08-04 16:01:47",
+    "pivot":{"vpf_id":1,"qualification_id":6,"date_awarded":"2015-08-04"}
+}
+```  
+  
